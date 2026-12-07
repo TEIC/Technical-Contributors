@@ -14,12 +14,14 @@ What does it entail to be a Technical Contributor?
 - Participate in individual mentoring sessions with Technical Council members.
 
 ### What you will learn
-Upon completing the program, Technical Contributors will Gain a complete understanding of TEI development work. Through self-study and mentoring sessions, you will:
+Upon completing the program, Technical Contributors will gain a complete understanding of TEI development work. Through self-study and mentoring sessions, you will:
 
 - Have a deeper understanding of the TEI Guidelines and Stylesheets source code.
-- Know how to use GitHub, Git, Docker, and the command line (bash).
+- Know how to use GitHub, Git, Docker, and the command line (bash or zsh).
 - Be able to edit the Guidelines and Stylesheets.
-- Be able to build and test the TEI Guidelines and schemas.
+- Be able to build and test the TEI Guidelines
+  - including schemas and exemplars,
+  - both locally and on Jenkins (our CI server).
 - Know how to address GitHub issues. 
 - Be able to create and merge Pull Requests.
 
