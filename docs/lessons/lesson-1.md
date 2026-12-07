@@ -9,8 +9,8 @@ In this lesson, you learn how the TEI Guidelines are organised. The TEI encoding
 
 You'll find detailed information about this system in the [first chapter](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ST.html) of the TEI Guidelines. The references below link to overviews of modules, attribute classes, element classes, macros, and datatypes:
  
-    * [Elements](https://tei-c.org/release/doc/tei-p5-doc/en/html/REF-ELEMENTS.html)
-    * [Attributes](https://tei-c.org/release/doc/tei-p5-doc/en/html/REF-ATTS.html)
-    * [Attribute Classes](https://tei-c.org/release/doc/tei-p5-doc/en/html/REF-CLASSES-ATTS.html)
-    * [Model Classes](https://tei-c.org/release/doc/tei-p5-doc/en/html/REF-CLASSES-MODEL.html)
-    * [Datatypes and Other Macros](https://tei-c.org/release/doc/tei-p5-doc/en/html/REF-MACROS.html)
+* [Elements](https://tei-c.org/release/doc/tei-p5-doc/en/html/REF-ELEMENTS.html)
+* [Attributes](https://tei-c.org/release/doc/tei-p5-doc/en/html/REF-ATTS.html)
+* [Attribute Classes](https://tei-c.org/release/doc/tei-p5-doc/en/html/REF-CLASSES-ATTS.html)
+* [Model Classes](https://tei-c.org/release/doc/tei-p5-doc/en/html/REF-CLASSES-MODEL.html)
+* [Datatypes and Other Macros](https://tei-c.org/release/doc/tei-p5-doc/en/html/REF-MACROS.html)
